@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: a4b6f7d1ca234394a9bc47798481f735
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - coinItemPrefab: {fileID: 6672758558421482, guid: 75f65a72a2c0a12448f1b4eb03b0a478, type: 3}
+  - heartItemPrefab: {fileID: 6672758558421482, guid: 7d495c418c0881f40b99a3b2ef74db54, type: 3}
+  - ammoItemPrefab: {fileID: 6672758558421482, guid: 4c1a516d80946e549ad78d2a0c2214cf, type: 3}
+  - chocolateWallPrefab: {fileID: 768133031571945051, guid: ca0bcdd89d5b0bc4595a55d30929fdeb, type: 3}
+  - sodaFountainPrefab: {fileID: 6844880065571581311, guid: f3616ed49be722e4190cd94d89b55fdf, type: 3}
+  - mudZonePrefab: {fileID: 2541591897234011750, guid: 3a490b4161cef0e4085f2aa409837ce4, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
